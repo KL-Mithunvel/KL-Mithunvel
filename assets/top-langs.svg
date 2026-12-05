@@ -7,15 +7,15 @@
   <rect x="0.5" y="0.5" rx="8" width="494" height="420" class="card-bg" stroke="none"/>
   <text x="25" y="38" class="title">Langs distribution in my repos</text>
   <g transform="rotate(-90 247.5 160)">
-    <circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#e34c26" stroke-width="95" stroke-dasharray="125.63 298.45" stroke-dashoffset="-0.00"/><circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#3572A5" stroke-width="95" stroke-dasharray="123.47 298.45" stroke-dashoffset="-125.63"/><circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#DA5B0B" stroke-width="95" stroke-dasharray="16.90 298.45" stroke-dashoffset="-249.10"/><circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#f1e05a" stroke-width="95" stroke-dasharray="13.29 298.45" stroke-dashoffset="-265.99"/><circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#f34b7d" stroke-width="95" stroke-dasharray="6.39 298.45" stroke-dashoffset="-279.29"/><circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#563d7c" stroke-width="95" stroke-dasharray="3.55 298.45" stroke-dashoffset="-285.67"/><circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#4b5563" stroke-width="95" stroke-dasharray="9.23 298.45" stroke-dashoffset="-289.22"/>
+    <circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#e34c26" stroke-width="95" stroke-dasharray="125.70 298.45" stroke-dashoffset="-0.00"/><circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#3572A5" stroke-width="95" stroke-dasharray="123.46 298.45" stroke-dashoffset="-125.70"/><circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#DA5B0B" stroke-width="95" stroke-dasharray="16.87 298.45" stroke-dashoffset="-249.17"/><circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#f1e05a" stroke-width="95" stroke-dasharray="13.27 298.45" stroke-dashoffset="-266.04"/><circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#f34b7d" stroke-width="95" stroke-dasharray="6.38 298.45" stroke-dashoffset="-279.31"/><circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#563d7c" stroke-width="95" stroke-dasharray="3.55 298.45" stroke-dashoffset="-285.69"/><circle cx="247.5" cy="160.00" r="47.5" fill="none" stroke="#4b5563" stroke-width="95" stroke-dasharray="9.21 298.45" stroke-dashoffset="-289.24"/>
   </g>
   
     <circle cx="81.10" cy="289.00" r="6" fill="#e34c26"/>
-    <text x="97.10" y="294.00" class="lang-label">HTML 42.09%</text>
+    <text x="97.10" y="294.00" class="lang-label">HTML 42.12%</text>
     <circle cx="81.10" cy="321.00" r="6" fill="#3572A5"/>
     <text x="97.10" y="326.00" class="lang-label">Python 41.37%</text>
     <circle cx="81.10" cy="353.00" r="6" fill="#DA5B0B"/>
-    <text x="97.10" y="358.00" class="lang-label">Jupyter Notebook 5.66%</text>
+    <text x="97.10" y="358.00" class="lang-label">Jupyter Notebook 5.65%</text>
     <circle cx="81.10" cy="385.00" r="6" fill="#f1e05a"/>
     <text x="97.10" y="390.00" class="lang-label">JavaScript 4.45%</text>
     <circle cx="320.30" cy="289.00" r="6" fill="#f34b7d"/>
